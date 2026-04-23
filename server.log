@@ -1,0 +1,62 @@
+INFO:     Started server process [1803116]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8009 (Press CTRL+C to quit)
+INFO:     127.0.0.1:35984 - "GET /api/profiles?gender=male&country_id=NG&min_age=25&sort_by=age&order=desc&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36000 - "GET /api/profiles?page=2&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36006 - "GET /api/profiles/search?q=young%20males%20from%20nigeria&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59204 - "GET /api/profiles/search?q=adult%20males%20from%20kenya&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59208 - "GET /api/profiles/search?q=xyz123 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59206 - "GET /api/profiles/search?q=teenagers%20above%2017&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59216 - "GET /api/profiles/019dbc8d-3121-799d-a2eb-183dbf84cab4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59226 - "GET /api/profiles/nonexistent-id HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59240 - "GET /api/profiles/search HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:59254 - "HEAD /api/profiles HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:51754 - "GET /api/profiles?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51758 - "POST /api/seed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51768 - "GET /api/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60218 - "GET /api/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48412 - "GET /api/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33520 - "GET /api/profiles?gender=male&country_id=NG&min_age=25&sort_by=age&order=desc&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33532 - "GET /api/profiles/search?q=young%20males%20from%20nigeria&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33538 - "GET /api/profiles/search?q=females%20above%2030&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34586 - "GET /api/profiles/search?q=adult%20males%20from%20kenya&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34594 - "GET /api/profiles/search?q=xyz123 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34606 - "GET /api/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34618 - "GET /api/profiles/nonexistent-id HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:34626 - "POST /api/seed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43130 - "GET /api/profiles?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43144 - "POST /api/seed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44330 - "GET /api/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44336 - "GET /api/profiles?gender=female&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44352 - "GET /api/profiles?age_group=senior&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44358 - "GET /api/profiles?country_id=GH&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35358 - "GET /api/profiles?min_age=60&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35374 - "GET /api/profiles?max_age=12&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35384 - "GET /api/profiles?min_country_probability=0.95&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35378 - "GET /api/profiles?min_gender_probability=0.95&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36542 - "GET /api/profiles?gender=male&age_group=adult&country_id=NG&min_age=30&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36550 - "GET /api/profiles?gender=male&country_id=NG&sort_by=age&order=asc&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36566 - "GET /api/profiles?gender=male&country_id=NG&sort_by=age&order=desc&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36568 - "GET /api/profiles?sort_by=created_at&order=asc&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36578 - "GET /api/profiles?sort_by=gender_probability&order=desc&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36592 - "GET /api/profiles?page=2&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51340 - "GET /api/profiles?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51350 - "GET /api/profiles/019dbc8d-3121-799d-a2eb-183dbf84cab4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51370 - "GET /api/profiles/search HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:51364 - "GET /api/profiles/fake-id-123 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56994 - "GET /api/profiles/search?q=young%20males&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56996 - "GET /api/profiles/search?q=females%20above%2030&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57008 - "GET /api/profiles/search?q=people%20from%20angola&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /api/profiles/search?q=adult%20males%20from%20kenya&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57022 - "GET /api/profiles/search?q=teenagers%20above%2017&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54906 - "GET /api/profiles/search?q=children&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54920 - "GET /api/profiles/search?q=seniors%20from%20nigeria&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54924 - "GET /api/profiles/search?q=women%20from%20ghana&limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54928 - "GET /api/profiles/search?q= HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:54944 - "GET /api/profiles/search?q=xyzabc123 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58436 - "GET /api/profiles HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58452 - "GET /api/profiles?limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "GET /api/profiles?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58472 - "POST /api/seed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58474 - "GET /api/profiles HTTP/1.1" 200 OK
